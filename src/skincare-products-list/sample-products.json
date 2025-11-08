@@ -1,0 +1,82 @@
+{
+  "title": "Best Skincare Products 2025",
+  "description": "Top-rated skincare products for glowing skin",
+  "products": [
+    {
+      "id": "1",
+      "name": "Hydrating Hyaluronic Acid Serum",
+      "brand": "CeraVe",
+      "image": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=400&h=400&fit=crop",
+      "price": 14.99,
+      "originalPrice": 19.99,
+      "rating": 4.8,
+      "category": "Serum"
+    },
+    {
+      "id": "2",
+      "name": "Daily Facial Moisturizer SPF 30",
+      "brand": "Neutrogena",
+      "image": "https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?w=400&h=400&fit=crop",
+      "price": 12.99,
+      "rating": 4.5,
+      "category": "Moisturizer"
+    },
+    {
+      "id": "3",
+      "name": "Vitamin C Brightening Serum",
+      "brand": "The Ordinary",
+      "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=400&h=400&fit=crop",
+      "price": 8.5,
+      "originalPrice": 12.0,
+      "rating": 4.6,
+      "category": "Serum"
+    },
+    {
+      "id": "4",
+      "name": "Gentle Foaming Cleanser",
+      "brand": "La Roche-Posay",
+      "image": "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=400&h=400&fit=crop",
+      "price": 16.99,
+      "rating": 4.7,
+      "category": "Cleanser"
+    },
+    {
+      "id": "5",
+      "name": "Retinol Night Cream",
+      "brand": "RoC",
+      "image": "https://images.unsplash.com/photo-1570554886111-e80fcca6a029?w=400&h=400&fit=crop",
+      "price": 24.99,
+      "originalPrice": 29.99,
+      "rating": 4.4,
+      "category": "Night Cream"
+    },
+    {
+      "id": "6",
+      "name": "Niacinamide Pore Refining Toner",
+      "brand": "Paula's Choice",
+      "image": "https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?w=400&h=400&fit=crop",
+      "price": 29.5,
+      "rating": 4.9,
+      "category": "Toner"
+    },
+    {
+      "id": "7",
+      "name": "Hydrating Face Mask",
+      "brand": "Drunk Elephant",
+      "image": "https://images.unsplash.com/photo-1612817159949-195b6eb9e31a?w=400&h=400&fit=crop",
+      "price": 48.0,
+      "originalPrice": 56.0,
+      "rating": 4.3,
+      "category": "Mask"
+    },
+    {
+      "id": "8",
+      "name": "Mineral Sunscreen SPF 50",
+      "brand": "EltaMD",
+      "image": "https://images.unsplash.com/photo-1556228852-80a39a60b5ae?w=400&h=400&fit=crop",
+      "price": 37.0,
+      "rating": 4.8,
+      "category": "Sunscreen"
+    }
+  ]
+}

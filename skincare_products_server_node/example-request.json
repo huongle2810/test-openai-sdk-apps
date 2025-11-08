@@ -1,0 +1,54 @@
+{
+  "title": "Top Skincare Products for Glowing Skin",
+  "description": "Dermatologist-recommended products for a healthy, radiant complexion",
+  "products": [
+    {
+      "id": "1",
+      "name": "Hyaluronic Acid Serum",
+      "brand": "CeraVe",
+      "image": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=400&h=400&fit=crop",
+      "price": 14.99,
+      "originalPrice": 19.99,
+      "rating": 4.8,
+      "category": "Serum"
+    },
+    {
+      "id": "2",
+      "name": "Daily Facial Moisturizer SPF 30",
+      "brand": "Neutrogena",
+      "image": "https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?w=400&h=400&fit=crop",
+      "price": 12.99,
+      "rating": 4.5,
+      "category": "Moisturizer"
+    },
+    {
+      "id": "3",
+      "name": "Vitamin C Brightening Serum",
+      "brand": "The Ordinary",
+      "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=400&h=400&fit=crop",
+      "price": 8.5,
+      "originalPrice": 12.0,
+      "rating": 4.6,
+      "category": "Serum"
+    },
+    {
+      "id": "4",
+      "name": "Gentle Foaming Cleanser",
+      "brand": "La Roche-Posay",
+      "image": "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=400&h=400&fit=crop",
+      "price": 16.99,
+      "rating": 4.7,
+      "category": "Cleanser"
+    },
+    {
+      "id": "5",
+      "name": "Retinol Night Cream",
+      "brand": "RoC",
+      "image": "https://images.unsplash.com/photo-1570554886111-e80fcca6a029?w=400&h=400&fit=crop",
+      "price": 24.99,
+      "originalPrice": 29.99,
+      "rating": 4.4,
+      "category": "Night Cream"
+    }
+  ]
+}
